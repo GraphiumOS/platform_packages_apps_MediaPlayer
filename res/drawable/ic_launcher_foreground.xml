@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M37,35h34c4.42,0 8,3.58 8,8v26c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V43C29,38.58 32.58,35 37,35z" />
+
+    <!-- Elevated White Video Card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,33h34c4.42,0 8,3.58 8,8v26c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V41C29,36.58 32.58,33 37,33z" />
+
+    <!-- Pastel Film Accent Bars -->
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M35,38h38c1.1,0 2,0.9 2,2v0c0,1.1 -0.9,2 -2,2H35c-1.1,0 -2,-0.9 -2,-2v0C33,38.9 33.9,38 35,38z M35,66h24c1.1,0 2,0.9 2,2v0c0,1.1 -0.9,2 -2,2H35c-1.1,0 -2,-0.9 -2,-2v0C33,66.9 33.9,66 35,66z" />
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M62,66h11c1.1,0 2,0.9 2,2v0c0,1.1 -0.9,2 -2,2H62c-1.1,0 -2,-0.9 -2,-2v0C60,66.9 60.9,66 62,66z" />
+
+    <!-- Primary Indigo Play Triangle -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M48,45.8c0,-1.6 1.7,-2.6 3.1,-1.8l13.2,7.8c1.4,0.8 1.4,2.8 0,3.6L51.1,63.2c-1.4,0.8 -3.1,-0.2 -3.1,-1.8V45.8z" />
+</vector>

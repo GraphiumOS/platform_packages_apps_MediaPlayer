@@ -1,0 +1,62 @@
+// GraphiumOS MediaPlayer (com.graphium.mediaplayer), built from source.
+//
+// Pixel + Graphium Expressive Material 3 Compose video & movie library and cinema player
+// powered by Media3 (ExoPlayer) and Glide. Included by vendor/graphium/config/common.mk.
+
+android_app {
+    name: "MediaPlayer",
+    srcs: [
+        "src/**/*.kt",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    sdk_version: "current",
+    product_specific: true,
+    min_sdk_version: "33",
+    target_sdk_version: "36",
+
+    optimize: {
+        enabled: false,
+    },
+
+    kotlincflags: [
+        "-opt-in=androidx.media3.common.util.UnstableApi",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+        "-opt-in=androidx.compose.foundation.layout.ExperimentalLayoutApi",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.activity_activity-ktx",
+        "androidx.activity_activity-compose",
+        "androidx.compose.animation_animation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.graphics_graphics-shapes",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.recyclerview_recyclerview",
+        "androidx.annotation_annotation",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "kotlinx-coroutines-android",
+
+        // Media3 ExoPlayer + PlayerView via vendor/graphium/media3
+        "graphium-media3",
+
+        // Fast video frame thumbnails
+        "glide-annotation-and-compiler-prebuilt",
+        "glide-disklrucache-prebuilt",
+        "glide-gifdecoder-prebuilt",
+        "glide-prebuilt",
+    ],
+}

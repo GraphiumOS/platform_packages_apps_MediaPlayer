@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Graphium light palette (inspired by Gfiles) -->
+    <color name="app_bg">#F3F4F8</color>
+    <color name="surface_bar">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="search_bg">#E9EDF6</color>
+    <color name="chip_bg">#E9EDF6</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="primary_color">#006494</color>
+    <color name="accent_sky">#0EA5E9</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="fab_bg">#006494</color>
+    <color name="fab_icon">#FFFFFF</color>
+    <color name="badge_bg">#B3000000</color>
+    <color name="star_active">#F59E0B</color>
+    <color name="player_accent">#38BDF8</color>
+    <color name="player_hud_pill">#CC0B1220</color>
+</resources>
