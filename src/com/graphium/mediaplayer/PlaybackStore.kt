@@ -190,7 +190,7 @@ object PlaybackStore {
     }
 
     fun isDynamicColorEnabled(context: Context): Boolean =
-        prefs(context).getBoolean(KEY_DYNAMIC_COLOR, false)
+        prefs(context).getBoolean(KEY_DYNAMIC_COLOR, true)
 
     fun setDynamicColorEnabled(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean(KEY_DYNAMIC_COLOR, enabled).apply()

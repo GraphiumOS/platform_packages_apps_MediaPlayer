@@ -44,7 +44,7 @@ class MainActivity : AppCompatActivity() {
     private var gridMode by mutableStateOf(true)
     private var sortOrder by mutableStateOf(SortOrder.DATE_DESC)
     private var themeMode by mutableStateOf(PlaybackStore.MediaThemeMode.SYSTEM)
-    private var dynamicColor by mutableStateOf(false)
+    private var dynamicColor by mutableStateOf(true)
     private var bgAudioEnabled by mutableStateOf(false)
     private var autoPopupEnabled by mutableStateOf(false)
     private var hasOverlayPermission by mutableStateOf(false)

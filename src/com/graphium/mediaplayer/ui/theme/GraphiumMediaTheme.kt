@@ -193,7 +193,7 @@ private tailrec fun Context.findActivity(): Activity? = when (this) {
 @Composable
 fun GraphiumMediaTheme(
     themeMode: PlaybackStore.MediaThemeMode = PlaybackStore.MediaThemeMode.SYSTEM,
-    dynamicColor: Boolean = false,
+    dynamicColor: Boolean = true,
     forceDark: Boolean = false,
     syncSystemBars: Boolean = true,
     content: @Composable () -> Unit,
